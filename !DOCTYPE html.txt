@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dawid Grochalski | Psycholog</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:#f8f8f7;
+color:#2e2e2e;
+line-height:1.8;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(255,255,255,.95);
+backdrop-filter:blur(8px);
+box-shadow:0 1px 10px rgba(0,0,0,.05);
+z-index:1000;
+}
+
+nav{
+max-width:1200px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px;
+}
+
+.logo{
+font-family:'Lora',serif;
+font-size:24px;
+color:#23423a;
+font-weight:bold;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:35px;
+}
+
+nav a{
+text-decoration:none;
+color:#444;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#23423a;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:120px 10%;
+background:white;
+}
+
+.hero-content{
+max-width:700px;
+}
+
+.hero h1{
+font-family:'Lora',serif;
+font-size:56px;
+color:#23423a;
+margin-bottom:20px;
+}
+
+.hero h2{
+font-size:22px;
+font-weight:400;
+margin-bottom:30px;
+color:#777;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:40px;
+}
+
+.button{
+display:inline-block;
+padding:15px 32px;
+background:#23423a;
+color:white;
+text-decoration:none;
+border-radius:40px;
+transition:.3s;
+}
+
+.button:hover{
+background:#173028;
+}
+
+section{
+padding:100px 10%;
+max-width:1100px;
+margin:auto;
+}
+
+section h2{
+font-family:'Lora',serif;
+font-size:40px;
+color:#23423a;
+margin-bottom:35px;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:16px;
+box-shadow:0 10px 35px rgba(0,0,0,.05);
+}
+
+ul{
+padding-left:20px;
+}
+
+li{
+margin-bottom:14px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+footer{
+background:#23423a;
+color:white;
+text-align:center;
+padding:40px;
+margin-top:80px;
+}
+
+.contact p{
+margin:10px 0;
+font-size:18px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+nav{
+flex-direction:column;
+gap:15px;
+}
+
+nav ul{
+gap:20px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+Dawid Grochalski
+</div>
+
+<ul>
+
+<li><a href="#omnie">O mnie</a></li>
+<li><a href="#doswiadczenie">Doświadczenie</a></li>
+<li><a href="#szkolenia">Szkolenia</a></li>
+<li><a href="#kontakt">Kontakt</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Dawid Grochalski</h1>
+
+<h2>Psycholog • Mediator • Oligofrenopedagog</h2>
+
+<p>
+
+Wspieram dzieci, młodzież oraz ich rodziny w budowaniu dobrostanu psychicznego,
+rozwoju emocjonalnego oraz kompetencji społecznych.
+W swojej pracy kieruję się empatią, profesjonalizmem i indywidualnym podejściem
+do każdego człowieka.
+
+</p>
+
+<a href="#kontakt" class="button">
+Skontaktuj się
+</a>
+
+</div>
+
+</section>
+
+<section id="omnie">
+
+<h2>O mnie</h2>
+
+<div class="card">
+
+<p>
+
+Nazywam się <strong>Dawid Grochalski</strong> i jestem psychologiem pracującym
+w środowisku edukacyjnym. Swoje doświadczenie zdobywałem pracując
+z dziećmi w przedszkolu, szkole podstawowej oraz świetlicy terapeutycznej.
+
+</p>
+
+<br>
+
+<p>
+
+Ukończyłem studia podyplomowe z zakresu
+<strong>oligofrenopedagogiki</strong>,
+a także posiadam certyfikat
+<strong>VCC z zakresu mediacji sądowych i pozasądowych</strong>.
+
+</p>
+
+<br>
+
+<p>
+
+Wierzę, że każde dziecko posiada potencjał do rozwoju,
+a rolą psychologa jest stworzenie bezpiecznej przestrzeni,
+w której może ono rozwijać swoje możliwości.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="doswiadczenie">
+
+<h2>Doświadczenie</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Psycholog szkolny</h3>
+
+<p>
+Wsparcie psychologiczne dzieci i młodzieży, współpraca z rodzicami
+oraz nauczycielami.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Przedszkole</h3>
+
+<p>
+
+Praca z dziećmi w wieku przedszkolnym,
+wspieranie rozwoju emocjonalnego i społecznego.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Świetlica terapeutyczna</h3>
+
+<p>
+
+Praca z dziećmi wymagającymi szczególnego wsparcia
+oraz rozwijanie kompetencji społecznych.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="szkolenia">
+
+<h2>Szkolenia i kwalifikacje</h2>
+
+<div class="card">
+
+<ul>
+
+<li>Magister psychologii</li>
+
+<li>Studia podyplomowe z zakresu oligofrenopedagogiki</li>
+
+<li>Certyfikat VCC – Mediacje sądowe i pozasądowe</li>
+
+<li>Systematyczne doskonalenie zawodowe poprzez szkolenia i konferencje</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="kontakt">
+
+<h2>Kontakt</h2>
+
+<div class="card contact">
+
+<p><strong>Dawid Grochalski</strong></p>
+
+<p>📧 e-mail: kontakt@dawidgrochalski.pl</p>
+
+<p>📞 telefon: +48 XXX XXX XXX</p>
+
+<p>
+Zapraszam do kontaktu w celu uzyskania dodatkowych informacji.
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Dawid Grochalski | Psycholog
+
+</footer>
+
+</body>
+</html>
